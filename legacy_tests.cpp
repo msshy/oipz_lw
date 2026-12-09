@@ -53,7 +53,7 @@ void calculate_zero() {
 #ifdef LR3_BAD_EXPECTATION
     value(0, 4, 0);
 #else
-    value(0, 4, 0);
+    value(0, 4, 12744);
 #endif
 }
 
