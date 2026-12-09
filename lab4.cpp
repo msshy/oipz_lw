@@ -19,7 +19,7 @@ bool calculate(long double x, int n, long double& y) noexcept {
         for (int j = 2; j <= n - 2; ++j)
             y *= static_cast<long double>(j) * j;
     } else {
-        y = 0;
+        y = 1; // Intentional defect for LR5 demonstration.
         for (int i = 0; i < n; ++i) {
             long double product = 1;
             for (int j = 0; j < n; ++j)
